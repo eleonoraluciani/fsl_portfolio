@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FSL Portfolio — Eleonora Luciani</title>
+  
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <!-- Three.js 3D WebGL Engine -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Playfair+Display:ital,wght@1,600;1,800;1,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- WebGL 3D Canvas -->
+  <canvas id="canvas-3d-stars"></canvas>
+
+  <div class="main-wrapper">
+    <!-- Header Navigation -->
+    <nav class="py-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <span class="font-accent fw-bold text-uppercase fs-5" style="letter-spacing: 0.05em; color: var(--text-main);">
+          Eleonora Luciani
+        </span>
+        <span class="badge-stamp" style="background: var(--soft-rose-bg); border-color: rgba(226, 125, 113, 0.3); color: var(--soft-rose);">
+          FSL Portfolio
+        </span>
+      </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <section class="py-4 text-center">
+      <div class="container py-2">
+
+        <div class="mb-4 py-2">
+          <div class="d-flex justify-content-center gap-2 mb-3 flex-wrap">
+            <span class="badge-stamp" style="background: var(--soft-rose-bg); color: var(--soft-rose);">5° Anno ITIS Informatico</span>
+            <span class="badge-stamp" style="background: var(--soft-sage-bg); color: var(--soft-sage);">Esame di Stato 2026</span>
+          </div>
+
+          <h1 class="display-giant my-3">
+            Il Mio Percorso <br>
+            <span class="title-cursive">Formazione &amp; Lavoro</span>
+          </h1>
+
+          <p class="lead fw-medium mx-auto mt-3 mb-0" style="max-width: 680px; color: var(--text-muted);">
+            Eleonora Luciani — Tre distinte esperienze lavorative tra sviluppo software estero, gestione dei processi informatici aziendali e comunicazione visiva UI/UX.
+          </p>
+        </div>
+
+        <!-- Navigation Experience Cards -->
+        <div class="row g-3 justify-content-center mt-2">
+          <!-- 1. Code Monsters Card -->
+          <div class="col-md-4">
+            <a href="#section-codemonsters" class="company-summary-card text-start text-decoration-none">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-stamp text-nowrap" style="background: var(--soft-rose-bg); color: var(--soft-rose); font-size: 0.72rem;">08 GEN — 06 FEB</span>
+                  <small class="font-accent fw-bold text-uppercase" style="color: var(--text-muted);"><i class="bi bi-geo-alt-fill me-1" style="color: var(--soft-rose);"></i>A Coruña</small>
+                </div>
+                <h5 class="fw-bold font-accent mb-1 fs-4 text-dark">Code Monsters</h5>
+                <p class="small text-muted fw-medium mb-3">Coding, Sviluppo &amp; Robotica Educativa</p>
+              </div>
+              <div class="btn btn-custom btn-sm w-100">
+                Vai ai Dettagli <i class="bi bi-arrow-down ms-1"></i>
+              </div>
+            </a>
+          </div>
+
+          <!-- 2. Ricciutelli SRL Card -->
+          <div class="col-md-4">
+            <a href="#section-ricciutelli" class="company-summary-card text-start text-decoration-none">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-stamp text-nowrap" style="background: var(--soft-sage-bg); color: var(--soft-sage); font-size: 0.72rem;">03 GIU — 20 GIU</span>
+                  <small class="font-accent fw-bold text-uppercase" style="color: var(--text-muted);"><i class="bi bi-geo-alt-fill me-1" style="color: var(--soft-sage);"></i>Terni</small>
+                </div>
+                <h5 class="fw-bold font-accent mb-1 fs-4 text-dark">Ricciutelli S.r.l.</h5>
+                <p class="small text-muted fw-medium mb-3">Sistemi Informatici &amp; Processi Aziendali</p>
+              </div>
+              <div class="btn btn-custom btn-sm w-100">
+                Vai ai Dettagli <i class="bi bi-arrow-down ms-1"></i>
+              </div>
+            </a>
+          </div>
+
+          <!-- 3. Molly & Partners Card -->
+          <div class="col-md-4">
+            <a href="#section-molly" class="company-summary-card text-start text-decoration-none">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge-stamp text-nowrap" style="background: var(--soft-rose-bg); color: var(--soft-rose); font-size: 0.72rem;">14 SET — 03 OTT</span>
+                  <small class="font-accent fw-bold text-uppercase" style="color: var(--text-muted);"><i class="bi bi-geo-alt-fill me-1" style="color: var(--soft-rose);"></i>Terni</small>
+                </div>
+                <h5 class="fw-bold font-accent mb-1 fs-4 text-dark">Molly &amp; Partners</h5>
+                <p class="small text-muted fw-medium mb-3">Graphic Design, Branding &amp; UI/UX</p>
+              </div>
+              <div class="btn btn-custom btn-sm w-100">
+                Vai ai Dettagli <i class="bi bi-arrow-down ms-1"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Green Ticker Banner -->
+    <div class="ticker-banner-container">
+      <div class="ticker-wrap">
+        <div class="ticker-move">
+          <span class="ticker-item">CODE MONSTERS (A CORUÑA, SPAGNA)</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">PYTHON &amp; ROBOTICA EDUCATIVA</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">RICCIUTELLI SRL (TERNI)</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">SISTEMI INFORMATICI &amp; FLUSSI DATI</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">MOLLY &amp; PARTNERS (TERNI)</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">UI/UX DESIGN &amp; BRAND IDENTITY</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">MOBILITÀ ERASMUS+ SPAGNA</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">ITIS INFORMATICO &amp; TELECOMUNICAZIONI</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">CODE MONSTERS (A CORUÑA, SPAGNA)</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">PYTHON &amp; ROBOTICA EDUCATIVA</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">RICCIUTELLI SRL (TERNI)</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">SISTEMI INFORMATICI &amp; FLUSSI DATI</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">MOLLY &amp; PARTNERS (TERNI)</span><span class="ticker-divider">◆</span>
+          <span class="ticker-item">UI/UX DESIGN &amp; BRAND IDENTITY</span><span class="ticker-divider">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Detailed Experience Sections -->
+    <section class="container py-5">
+
+      <!-- 1. CODE MONSTERS SECTION -->
+      <div id="section-codemonsters" class="row g-4 align-items-center mb-5 pb-4 pt-3">
+        <div class="col-lg-6">
+          <div class="tilted-frame p-2" style="transform: rotate(-1.8deg);">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Code Monsters Experience">
+          </div>
+        </div>
+        <div class="col-lg-6 ps-lg-4">
+          <div class="glass-panel p-4">
+            <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
+              <span class="badge-stamp" style="background: var(--soft-sage-bg); color: var(--soft-sage);">8 Gennaio – 6 Febbraio</span>
+              <span class="fw-bold font-accent small text-muted"><i class="bi bi-globe me-1" style="color: var(--soft-sage);"></i>A Coruña, Spagna</span>
+            </div>
+            <h2 class="display-5 fw-bold text-uppercase font-accent mb-3 text-dark">01. Code Monsters</h2>
+            <p class="fs-5" style="color: #2D3330;">
+              Esperienza internazionale Erasmus+ in Spagna incentrata sulla programmazione software Python, sull'interfacciamento con schede hardware e sensori e sullo sviluppo di moduli software per la robotica educativa.
+            </p>
+            <p class="small text-muted mb-3">
+              Attività svolte: Scrittura di script Python per il controllo di sensori hardware, ottimizzazione di algoritmi di lettura dati, stesura di documentazione tecnica bilingue ed erogazione di laboratori di coding guidato.
+            </p>
+            <button class="btn btn-custom mt-2" onclick="openModal('modal1')">
+              Esplora Dettagli e Galleria <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. RICCIUTELLI SRL SECTION -->
+      <div id="section-ricciutelli" class="row g-4 align-items-center mb-5 pb-4 pt-3 flex-lg-row-reverse">
+        <div class="col-lg-6">
+          <div class="tilted-frame p-2" style="transform: rotate(1.8deg);">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Ricciutelli Experience">
+          </div>
+        </div>
+        <div class="col-lg-6 pe-lg-4">
+          <div class="glass-panel p-4">
+            <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
+              <span class="badge-stamp" style="background: var(--soft-rose-bg); color: var(--soft-rose);">3 Giugno – 20 Giugno</span>
+              <span class="fw-bold font-accent small text-muted"><i class="bi bi-building me-1" style="color: var(--soft-rose);"></i>Terni</span>
+            </div>
+            <h2 class="display-5 fw-bold text-uppercase font-accent mb-3 text-dark">02. Ricciutelli S.r.l.</h2>
+            <p class="fs-5" style="color: #2D3330;">
+              Analisi delle infrastrutture informatiche aziendali e affiancamento diretto nella gestione dei flussi organizzativi, della digitalizzazione documentale e del monitoraggio dei sistemi gestionali ERP.
+            </p>
+            <p class="small text-muted mb-3">
+              Attività svolte: Mappatura dei flussi informativi aziendali, verifica dei protocolli di backup dei dati di rete, riconfigurazione postazioni di lavoro e analisi dell'integrazione tra software gestionale e processi amministrativi.
+            </p>
+            <button class="btn btn-custom mt-2" onclick="openModal('modal2')">
+              Esplora Dettagli e Galleria <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. MOLLY & PARTNERS SECTION -->
+      <div id="section-molly" class="row g-4 align-items-center mb-5 pt-3">
+        <div class="col-lg-6">
+          <div class="tilted-frame p-2" style="transform: rotate(-1.2deg);">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" alt="Molly & Partners Experience">
+          </div>
+        </div>
+        <div class="col-lg-6 ps-lg-4">
+          <div class="glass-panel p-4">
+            <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
+              <span class="badge-stamp" style="background: var(--soft-sage-bg); color: var(--soft-sage);">14 Settembre – 3 Ottobre</span>
+              <span class="fw-bold font-accent small text-muted"><i class="bi bi-palette me-1" style="color: var(--soft-sage);"></i>Terni</span>
+            </div>
+            <h2 class="display-5 fw-bold text-uppercase font-accent mb-3 text-dark">03. Molly &amp; Partners</h2>
+            <p class="fs-5" style="color: #2D3330;">
+              Progettazione visiva, studio avanzato di brand identity e realizzazione di wireframe e prototipi interattivi UI/UX per piattaforme web presso un'agenzia di comunicazione strategica.
+            </p>
+            <p class="small text-muted mb-3">
+              Attività svolte: Realizzazione di layout d'interfaccia responsive su Figma, studio di tavole cromatiche e typography scale, creazione di asset vettoriali e collaborazione nei flussi di consegna "design-to-code".
+            </p>
+            <button class="btn btn-custom mt-2" onclick="openModal('modal3')">
+              Esplora Dettagli e Galleria <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- MODAL 1: CODE MONSTERS -->
+    <div class="custom-modal-overlay" id="modal1" onclick="handleBackdropClick(event, 'modal1')">
+      <div class="custom-modal-card">
+        <div class="custom-modal-header">
+          <div>
+            <span class="badge-stamp mb-2" style="background: var(--soft-sage-bg); color: var(--soft-sage);">Mobilità Erasmus+ VET</span>
+            <h3 class="font-accent fw-bold text-uppercase fs-4 mb-0 text-dark">Code Monsters — A Coruña (Spagna)</h3>
+            <p class="small text-muted mb-0 font-accent"><i class="bi bi-calendar3 me-1"></i>8 Gennaio – 6 Febbraio | 120 Ore di Sviluppo &amp; Coding</p>
+          </div>
+          <button type="button" class="btn-close-custom" onclick="closeModal('modal1')" aria-label="Chiudi"><i class="bi bi-x-lg"></i></button>
+        </div>
+
+        <div class="custom-modal-body">
+          <div class="row g-4 align-items-center">
+            <!-- Colonna Sinistra: Testo e Competenze -->
+            <div class="col-lg-7">
+              <div class="mb-4">
+                <h5 class="fw-bold font-accent text-uppercase border-bottom pb-2" style="border-color: rgba(0,0,0,0.08) !important; color: var(--soft-sage);">
+                  <i class="bi bi-file-earmark-text me-2"></i>Relazione Dettagliata dell'Esperienza
+                </h5>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-3">
+                  L'esperienza lavorativa svolta presso l'azienda <strong class="text-dark">Code Monsters</strong> di A Coruña (Spagna) ha rappresentato una fondamentale tappa di crescita sia sul piano tecnico-professionale che su quello personale e linguistico. L'inserimento in un contesto aziendale internazionale ha richiesto un rapido adattamento a metodologie di lavoro agile e all'utilizzo quotidiano delle lingue inglese e spagnola.
+                </p>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-3">
+                  Durante il mese di permanenza, le attività principali si sono concentrate sullo <strong class="text-dark">sviluppo di script Python</strong> destinati alla gestione e al controllo di kit di robotica educativa e sensori hardware integrati. Insieme al team tecnico dell'azienda, mi sono occupata dell'ottimizzazione del codice per la lettura dati da microcontrollori, oltre alla stesura di linee guida e documentazione tecnica in lingua per i laboratori didattici.
+                </p>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-0">
+                  In aggiunta alla componente software, l'esperienza ha stimolato notevolmente le capacità di <em class="text-dark">problem solving</em> e il lavoro in team multiculturale, insegnandomi a strutturare codice ordinato e riutilizzabile secondo le best practice.
+                </p>
+              </div>
+
+              <div class="p-3.5 p-3 rounded-4" style="background: var(--soft-sage-bg); border: var(--border-subtle);">
+                <h6 class="fw-bold font-accent text-uppercase mb-2" style="color: var(--soft-sage);"><i class="bi bi-check2-circle me-1"></i>Competenze Tecniche &amp; Soft Skills Sviluppate:</h6>
+                <div class="d-flex flex-column gap-2 small" style="color: #2D3330;">
+                  <div><i class="bi bi-code-slash me-2" style="color: var(--soft-sage);"></i> <strong>Programmazione Python:</strong> Algoritmi e gestione flussi dati</div>
+                  <div><i class="bi bi-cpu me-2" style="color: var(--soft-sage);"></i> <strong>Hardware &amp; Sensori:</strong> Interfacciamento con microcontrollori</div>
+                  <div><i class="bi bi-translate me-2" style="color: var(--soft-sage);"></i> <strong>Comunicazione Bilingue:</strong> Utilizzo professionale di Spagnolo e Inglese</div>
+                  <div><i class="bi bi-people me-2" style="color: var(--soft-sage);"></i> <strong>Teamwork Internazionale:</strong> Collaborazione in team multiculturale</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Colonna Destra: Galleria Fotografica Centrata -->
+            <div class="col-lg-5">
+              <h5 class="fw-bold font-accent text-uppercase mb-3 text-dark">
+                <i class="bi bi-images me-2" style="color: var(--soft-sage);"></i>Galleria Fotografica
+              </h5>
+              
+              <div class="spotlight-gallery-wrapper" id="gallery-modal1">
+                <button class="spotlight-nav-btn spotlight-btn-prev" onclick="navigateSpotlight('modal1', -1)" aria-label="Precedente"><i class="bi bi-chevron-left"></i></button>
+                <button class="spotlight-nav-btn spotlight-btn-next" onclick="navigateSpotlight('modal1', 1)" aria-label="Successivo"><i class="bi bi-chevron-right"></i></button>
+                
+                <div class="spotlight-counter-badge" id="counter-modal1">1 / 5</div>
+
+                <div class="spotlight-viewport" onscroll="updateSpotlightCounter('modal1')">
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80" alt="Code Monsters 1"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1000&q=80" alt="Code Monsters 2"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80" alt="Code Monsters 3"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80" alt="Code Monsters 4"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1000&q=80" alt="Code Monsters 5"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 2: RICCIUTELLI SRL -->
+    <div class="custom-modal-overlay" id="modal2" onclick="handleBackdropClick(event, 'modal2')">
+      <div class="custom-modal-card">
+        <div class="custom-modal-header">
+          <div>
+            <span class="badge-stamp mb-2" style="background: var(--soft-rose-bg); color: var(--soft-rose);">Tirocinio Aziendale Terni</span>
+            <h3 class="font-accent fw-bold text-uppercase fs-4 mb-0 text-dark">Ricciutelli S.r.l. — Terni</h3>
+            <p class="small text-muted mb-0 font-accent"><i class="bi bi-calendar3 me-1"></i>3 Giugno – 20 Giugno | Gestione Sistemi &amp; Processi IT</p>
+          </div>
+          <button type="button" class="btn-close-custom" onclick="closeModal('modal2')" aria-label="Chiudi"><i class="bi bi-x-lg"></i></button>
+        </div>
+
+        <div class="custom-modal-body">
+          <div class="row g-4 align-items-center">
+            <!-- Colonna Sinistra: Testo e Competenze -->
+            <div class="col-lg-7">
+              <div class="mb-4">
+                <h5 class="fw-bold font-accent text-uppercase border-bottom pb-2" style="border-color: rgba(0,0,0,0.08) !important; color: var(--soft-rose);">
+                  <i class="bi bi-file-earmark-text me-2"></i>Relazione Dettagliata dell'Esperienza
+                </h5>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-3">
+                  L'esperienza svolta presso la <strong class="text-dark">Ricciutelli S.r.l.</strong> ha permesso di esplorare dall'interno l'organizzazione informatica ed economico-gestionale di una consolidata realtà industriale del territorio ternano. Il tirocinio si è focalizzato sulla comprensione di come le tecnologie informatiche supportino quotidianamente l'efficienza operativa e la continuità del business.
+                </p>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-3">
+                  Durante il percorso, ho affiancato i responsabili dell'area IT e amministrativa nell'<strong class="text-dark">analisi dei flussi dati aziendali</strong>, nella gestione e digitalizzazione della documentazione contabile e nella verifica del corretto funzionamento delle postazioni e dei software gestionali ERP. Particolare attenzione è stata dedicata alla verifica delle procedure di backup periodico dei dati e alla sicurezza della rete locale (LAN).
+                </p>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-0">
+                  Questa attività ha rafforzato la mia comprensione dell'Informatica non solo come scrittura di codice, ma come fattore abilitante indispensabile per l'ottimizzazione dei processi aziendali e la risoluzione tempestiva delle criticità.
+                </p>
+              </div>
+
+              <div class="p-3.5 p-3 rounded-4" style="background: var(--soft-rose-bg); border: var(--border-subtle);">
+                <h6 class="fw-bold font-accent text-uppercase mb-2" style="color: var(--soft-rose);"><i class="bi bi-check2-circle me-1"></i>Competenze Tecniche &amp; Soft Skills Sviluppate:</h6>
+                <div class="d-flex flex-column gap-2 small" style="color: #2D3330;">
+                  <div><i class="bi bi-diagram-3 me-2" style="color: var(--soft-rose);"></i> <strong>Gestione Flussi Informativi:</strong> Integrazione con sistemi gestionali ERP</div>
+                  <div><i class="bi bi-hdd-network me-2" style="color: var(--soft-rose);"></i> <strong>Infrastruttura di Rete:</strong> Monitoraggio LAN e backup periodico dei dati</div>
+                  <div><i class="bi bi-calculator me-2" style="color: var(--soft-rose);"></i> <strong>Processi Amministrativi:</strong> Digitalizzazione e gestione documentale</div>
+                  <div><i class="bi bi-shield-check me-2" style="color: var(--soft-rose);"></i> <strong>Sicurezza IT:</strong> Protocolli di protezione e continuità operativa</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Colonna Destra: Galleria Fotografica Centrata -->
+            <div class="col-lg-5">
+              <h5 class="fw-bold font-accent text-uppercase mb-3 text-dark">
+                <i class="bi bi-images me-2" style="color: var(--soft-rose);"></i>Galleria Fotografica
+              </h5>
+              
+              <div class="spotlight-gallery-wrapper" id="gallery-modal2">
+                <button class="spotlight-nav-btn spotlight-btn-prev" onclick="navigateSpotlight('modal2', -1)" aria-label="Precedente"><i class="bi bi-chevron-left"></i></button>
+                <button class="spotlight-nav-btn spotlight-btn-next" onclick="navigateSpotlight('modal2', 1)" aria-label="Successivo"><i class="bi bi-chevron-right"></i></button>
+                
+                <div class="spotlight-counter-badge" id="counter-modal2">1 / 5</div>
+
+                <div class="spotlight-viewport" onscroll="updateSpotlightCounter('modal2')">
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" alt="Ricciutelli 1"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1000&q=80" alt="Ricciutelli 2"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80" alt="Ricciutelli 3"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=80" alt="Ricciutelli 4"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Ricciutelli 5"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 3: MOLLY & PARTNERS -->
+    <div class="custom-modal-overlay" id="modal3" onclick="handleBackdropClick(event, 'modal3')">
+      <div class="custom-modal-card">
+        <div class="custom-modal-header">
+          <div>
+            <span class="badge-stamp mb-2" style="background: var(--soft-sage-bg); color: var(--soft-sage);">Agenzia di Comunicazione</span>
+            <h3 class="font-accent fw-bold text-uppercase fs-4 mb-0 text-dark">Molly &amp; Partners — Terni</h3>
+            <p class="small text-muted mb-0 font-accent"><i class="bi bi-calendar3 me-1"></i>14 Settembre – 3 Ottobre | Graphic Design &amp; UI/UX</p>
+          </div>
+          <button type="button" class="btn-close-custom" onclick="closeModal('modal3')" aria-label="Chiudi"><i class="bi bi-x-lg"></i></button>
+        </div>
+
+        <div class="custom-modal-body">
+          <div class="row g-4 align-items-center">
+            <!-- Colonna Sinistra: Testo e Competenze -->
+            <div class="col-lg-7">
+              <div class="mb-4">
+                <h5 class="fw-bold font-accent text-uppercase border-bottom pb-2" style="border-color: rgba(0,0,0,0.08) !important; color: var(--soft-sage);">
+                  <i class="bi bi-file-earmark-text me-2"></i>Relazione Dettagliata dell'Esperienza
+                </h5>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-3">
+                  L'esperienza presso l'agenzia <strong class="text-dark">Molly &amp; Partners</strong> ha rappresentato un connubio perfetto tra la mia preparazione tecnica informatica e l'interesse per la progettazione visiva, l'architettura dell'informazione e la grafica pubblicitaria.
+                </p>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-3">
+                  In agenzia mi sono occupata della realizzazione di <strong class="text-dark">wireframe e layout interattivi (UI/UX)</strong> per la declinazione di siti web e piattaforme digitali dei clienti. Ho collaborato alla selezione di palette cromatiche, font tipografici e componenti grafiche vettoriali, assicurando un'esperienza utente fluida, accessibile ed esteticamente coordinata.
+                </p>
+                <p style="line-height: 1.7; color: #2D3330; font-size: 0.95rem;" class="mb-0">
+                  Inoltre, ho avuto l'opportunità di partecipare direttamente ai brief creativi con il team di comunicazione, comprendendo l'importanza del passaggio di consegne ("design-to-code") tra il visual designer e gli sviluppatori frontend web.
+                </p>
+              </div>
+
+              <div class="p-3.5 p-3 rounded-4" style="background: var(--soft-sage-bg); border: var(--border-subtle);">
+                <h6 class="fw-bold font-accent text-uppercase mb-2" style="color: var(--soft-sage);"><i class="bi bi-check2-circle me-1"></i>Competenze Tecniche &amp; Soft Skills Sviluppate:</h6>
+                <div class="d-flex flex-column gap-2 small" style="color: #2D3330;">
+                  <div><i class="bi bi-window-sidebar me-2" style="color: var(--soft-sage);"></i> <strong>Prototipazione UI/UX:</strong> Creazione wireframe e layout d'interfaccia</div>
+                  <div><i class="bi bi-palette me-2" style="color: var(--soft-sage);"></i> <strong>Brand Identity:</strong> Selezione sistemi cromatici e typography scale</div>
+                  <div><i class="bi bi-vector-pen me-2" style="color: var(--soft-sage);"></i> <strong>Grafica Vettoriale:</strong> Progettazione di asset digitali responsive</div>
+                  <div><i class="bi bi-chat-heart me-2" style="color: var(--soft-sage);"></i> <strong>Design-to-Code:</strong> Collaborazione nel passaggio consegne sviluppatori</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Colonna Destra: Galleria Fotografica Centrata -->
+            <div class="col-lg-5">
+              <h5 class="fw-bold font-accent text-uppercase mb-3 text-dark">
+                <i class="bi bi-images me-2" style="color: var(--soft-sage);"></i>Galleria Fotografica
+              </h5>
+              
+              <div class="spotlight-gallery-wrapper" id="gallery-modal3">
+                <button class="spotlight-nav-btn spotlight-btn-prev" onclick="navigateSpotlight('modal3', -1)" aria-label="Precedente"><i class="bi bi-chevron-left"></i></button>
+                <button class="spotlight-nav-btn spotlight-btn-next" onclick="navigateSpotlight('modal3', 1)" aria-label="Successivo"><i class="bi bi-chevron-right"></i></button>
+                
+                <div class="spotlight-counter-badge" id="counter-modal3">1 / 5</div>
+
+                <div class="spotlight-viewport" onscroll="updateSpotlightCounter('modal3')">
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1000&q=80" alt="Molly Partners 1"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1000&q=80" alt="Molly Partners 2"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1542744094-3a31216994ef?auto=format&fit=crop&w=1000&q=80" alt="Molly Partners 3"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1000&q=80" alt="Molly Partners 4"></div>
+                  <div class="spotlight-slide"><img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=1000&q=80" alt="Molly Partners 5"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="mt-5 pt-4 pb-5" style="border-top: var(--border-subtle); background: rgba(245, 242, 237, 0.65);">
+      <div class="container">
+        <div class="p-4 p-md-5 rounded-4 mb-4" style="background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(12px); border: var(--border-subtle); box-shadow: var(--box-shadow-soft);">
+          <div class="row g-4 justify-content-between align-items-center">
+            
+            <div class="col-md-7 col-lg-6">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <span class="badge-stamp" style="background: var(--soft-sage-bg); color: var(--soft-sage); font-size: 0.75rem;">FSL / PCTO 2026</span>
+                <span class="badge-stamp" style="background: var(--soft-rose-bg); color: var(--soft-rose); font-size: 0.75rem;">ITIS Informatico</span>
+              </div>
+              <h3 class="font-accent fw-bold text-uppercase mb-2 text-dark" style="letter-spacing: -0.02em;">
+                Eleonora Luciani
+              </h3>
+              <p class="text-muted small mb-0" style="max-width: 440px; line-height: 1.6;">
+                Percorso Formazione Scuola Lavoro incentrato su sviluppo software, gestione dei sistemi informatici ed elaborazione dell'interfaccia visiva (UI/UX).
+              </p>
+            </div>
+
+            <div class="col-md-5 col-lg-4 text-md-end">
+              <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" class="btn btn-custom btn-sm mb-3 w-100 w-md-auto">
+                <i class="bi bi-arrow-up me-1"></i> Torna in Alto
+              </button>
+              <div class="d-flex gap-2 justify-content-md-end">
+                <span class="badge-stamp" style="background: var(--soft-rose-bg); color: var(--soft-rose); font-size: 0.72rem;">
+                  <i class="bi bi-mortarboard-fill me-1"></i> Esame di Stato 2026
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 pt-2 px-2">
+          <span class="small text-muted font-accent">
+            &copy; 2026 Eleonora Luciani. Tutti i diritti riservati.
+          </span>
+          <span class="small text-muted font-accent">
+            Indirizzo Informatica &amp; Telecomunicazioni
+          </span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Custom JS -->
+  <script src="js/modals.js"></script>
+  <script src="js/stars3d.js"></script>
+</body>
+</html>
